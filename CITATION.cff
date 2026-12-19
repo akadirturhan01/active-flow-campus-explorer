@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Active-Flow Campus Explorer: Interactive Bicycle-Sharing Network, Slope Impedance & Phased Station Tool"
+message: "If you use this interactive explorer or methodology, please cite the accompanying Sustainability article."
+type: software
+authors:
+  - family-names: "Turhan"
+    given-names: "Abdülkadir"
+    orcid: "https://orcid.org/0009-0004-5452-0930"
+    affiliation: "Department of Architecture, Faculty of Architecture, Çukurova University, Adana, Türkiye"
+url: "https://akadirturhan01.github.io/active-flow-campus-explorer/"
+repository-code: "https://github.com/akadirturhan01/active-flow-campus-explorer"
+license: CC-BY-4.0
+keywords:
+  - smart bicycle-sharing
+  - campus mobility
+  - spatial legibility
+  - slope impedance
+  - computational architecture
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Yılmaz"
+      given-names: "Nurdan"
+    - family-names: "Çelik"
+      given-names: "Emine Yıldız"
+    - family-names: "Turhan"
+      given-names: "Abdülkadir"
+      orcid: "https://orcid.org/0009-0004-5452-0930"
+  title: "Active-Flow Campus: Translating Participatory Evidence, Topography, and Spatial Legibility into a Smart Bicycle-Sharing Network Framework"
+  journal: "Sustainability"
+  year: 2026
+  volume: 18
+  issue: 19
+  start: 10225
+  doi: "10.3390/su181910225"
