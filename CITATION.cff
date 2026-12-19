@@ -20,9 +20,10 @@ preferred-citation:
   type: article
   authors:
     - family-names: "Yılmaz"
-      given-names: "Nurdan"
+      given-names: "Nur"
     - family-names: "Çelik"
-      given-names: "Emine Yıldız"
+      given-names: "Elif Yazgı"
+      orcid: "https://orcid.org/0009-0008-2981-6667"
     - family-names: "Turhan"
       given-names: "Abdülkadir"
       orcid: "https://orcid.org/0009-0004-5452-0930"
